@@ -1,0 +1,2 @@
+# Count the shiftlab package (not notebook output) as the repository language
+*.ipynb linguist-documentation
