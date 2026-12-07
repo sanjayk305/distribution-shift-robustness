@@ -1,0 +1,66 @@
+model,severity,mean,std
+Gaussian naive Bayes,0.0,0.9756,0.0222
+Gaussian naive Bayes,0.25,0.9594,0.0319
+Gaussian naive Bayes,0.5,0.92,0.0444
+Gaussian naive Bayes,0.75,0.8511,0.0601
+Gaussian naive Bayes,1.0,0.7228,0.0636
+Gaussian naive Bayes,1.25,0.5811,0.0632
+Gaussian naive Bayes,1.5,0.4739,0.0554
+Gaussian naive Bayes,1.75,0.4067,0.0274
+Gaussian naive Bayes,2.0,0.3939,0.0122
+Gaussian naive Bayes,2.25,0.3894,0.0039
+Gaussian naive Bayes,2.5,0.3889,0.0
+Gaussian naive Bayes,2.75,0.3889,0.0
+Gaussian naive Bayes,3.0,0.3889,0.0
+Logistic regression,0.0,0.9828,0.0201
+Logistic regression,0.25,0.9772,0.0208
+Logistic regression,0.5,0.9594,0.0314
+Logistic regression,0.75,0.925,0.0421
+Logistic regression,1.0,0.9094,0.0396
+Logistic regression,1.25,0.8661,0.0504
+Logistic regression,1.5,0.8094,0.0489
+Logistic regression,1.75,0.7506,0.0626
+Logistic regression,2.0,0.6978,0.0462
+Logistic regression,2.25,0.67,0.0419
+Logistic regression,2.5,0.6544,0.0351
+Logistic regression,2.75,0.6456,0.03
+Logistic regression,3.0,0.6428,0.0302
+MLP,0.0,0.9744,0.028
+MLP,0.25,0.9678,0.0259
+MLP,0.5,0.9478,0.0441
+MLP,0.75,0.9133,0.0494
+MLP,1.0,0.8789,0.0634
+MLP,1.25,0.8333,0.0745
+MLP,1.5,0.7694,0.0774
+MLP,1.75,0.7161,0.0762
+MLP,2.0,0.6756,0.0793
+MLP,2.25,0.6428,0.0723
+MLP,2.5,0.6228,0.0694
+MLP,2.75,0.6006,0.0744
+MLP,3.0,0.5839,0.0831
+Random forest,0.0,0.9844,0.017
+Random forest,0.25,0.9572,0.0328
+Random forest,0.5,0.9406,0.042
+Random forest,0.75,0.8806,0.0584
+Random forest,1.0,0.8078,0.0558
+Random forest,1.25,0.7433,0.0629
+Random forest,1.5,0.6983,0.0499
+Random forest,1.75,0.6689,0.0492
+Random forest,2.0,0.6617,0.043
+Random forest,2.25,0.6556,0.0401
+Random forest,2.5,0.6561,0.0434
+Random forest,2.75,0.6561,0.0434
+Random forest,3.0,0.655,0.0435
+SVM (RBF),0.0,0.9817,0.0229
+SVM (RBF),0.25,0.9828,0.0201
+SVM (RBF),0.5,0.9522,0.0416
+SVM (RBF),0.75,0.89,0.0473
+SVM (RBF),1.0,0.8133,0.053
+SVM (RBF),1.25,0.6056,0.0558
+SVM (RBF),1.5,0.4628,0.0478
+SVM (RBF),1.75,0.3894,0.0039
+SVM (RBF),2.0,0.3889,0.0
+SVM (RBF),2.25,0.3889,0.0
+SVM (RBF),2.5,0.3889,0.0
+SVM (RBF),2.75,0.3889,0.0
+SVM (RBF),3.0,0.3889,0.0

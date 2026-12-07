@@ -1,0 +1,6 @@
+model,alcalinity_of_ash,ash,flavanoids,proanthocyanins,proline
+Gaussian naive Bayes,1.0,1.39,8.11,-0.83,5.17
+Logistic regression,1.89,3.22,1.22,0.28,6.78
+MLP,2.72,3.06,1.22,0.06,4.89
+Random forest,0.56,0.06,2.0,-0.17,8.17
+SVM (RBF),1.17,1.17,1.22,0.56,5.56

@@ -1,0 +1,6 @@
+,accuracy
+Logistic regression,0.8889
+Gaussian naive Bayes,0.8611
+SVM (RBF),0.8889
+Random forest,0.8889
+MLP,0.8889
